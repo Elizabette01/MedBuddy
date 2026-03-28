@@ -1,0 +1,14 @@
+{
+  "name": "medbuddy",
+  "version": "1.0.0",
+  "description": "Voice-first medication adherence coach",
+  "main": "test.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "elevenlabs": "^1.0.0",
+    "openai": "^4.0.0",
+    "node-fetch": "^2.6.7"
+  }
+}

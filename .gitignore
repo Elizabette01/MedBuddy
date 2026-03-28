@@ -1,0 +1,9 @@
+.venv/
+.env
+.env.*
+__pycache__/
+node_modules/
+lovable-dashboard/node_modules/
+.openclaw/
+*.sqlite
+*.db
